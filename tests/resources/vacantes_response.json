@@ -1,0 +1,288 @@
+{
+  "resultados": [
+    {
+      "CODIGO_VACANTE": "1626436242-68",
+      "TITULO_VACANTE": "Desarrollador/a de Software Full Stack",
+      "DESCRIPCION_VACANTE": "Importante empresa del sector servicios se encuentra en bÃºsqueda de un/a Desarrollador/a de Software Full Stack con una experiencia de tres (3) aÃ±os, con cargos relacionados.  FormaciÃ³n acadÃ©mica: Profesional, Especialista o MagÃ­ster en IngenierÃ­a de Sistemas o carreras afines. Se aceptan candidatos/as graduados/as o con estudios en curso.  Requerimientos y/o conocimientos para el cargo: - Profesional en IngenierÃ­a de Sistemas o carreras afines. - Experiencia en codificaciÃ³n, documentaciÃ³n e implementaciÃ³n de software Full Stack para aplicaciones web y mÃ³viles. - Conocimiento en metodologÃ­as Ã¡giles, pruebas unitarias y herramientas para el ciclo de vida del desarrollo de software con prÃ¡cticas DevOps. - Conocimientos en tecnologÃ­as de nube AWS. - Manejo de tecnologÃ­as de desarrollo Back End: JavaScript, Node.js, TypeScript, NestJS y Ruby (deseable). - Manejo de tecnologÃ­as de desarrollo Front End: React y Next.js (deseable Vue.js y Nuxt). - Experiencia en desarrollo",
+      "NIVEL_ESTUDIOS": "Universitarios",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "ANTIOQUIA",
+      "MUNICIPIO": "MEDELLÍN",
+      "TIPO_CONTRATO": "Término indefinido",
+      "CANTIDAD_VACANTES": 3,
+      "CARGO": "Desarrollador de software",
+      "FECHA_VENCIMIENTO": "2027-01-25T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Otras actividades de servicios personales",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 0,
+      "MESES_EXPERIENCIA_CARGO": 0,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-07-27T00:00:00.000Z",
+      "BUSQUEDA": "1626436242-68 CAJA DE COMPENSACIoN FAMILIAR DE ANTIOQUIA -COMFAMA Importante empresa del sector servicios se encuentra en bÃºsqueda de un/a Desarrollador/a de Software Full Stack con una experiencia de tres (3) aÃ±os, con cargos relacionados.  FormaciÃ³n acadÃ©mica: Profesional, Especialista o MagÃ­ster en IngenierÃ­a de Sistemas o carreras afines. Se aceptan candidatos/as graduados/as o con estudios en curso.  Requerimientos y/o conocimientos para el cargo: - Profesional en IngenierÃ­a de Sistemas o carreras afines. - Experiencia en codificaciÃ³n, documentaciÃ³n e implementaciÃ³n de software Full Stack para aplicaciones web y mÃ³viles. - Conocimiento en metodologÃ­as Ã¡giles, pruebas unitarias y herramientas para el ciclo de vida del desarrollo de software con prÃ¡cticas DevOps. - Conocimientos en tecnologÃ­as de nube AWS. - Manejo de tecnologÃ­as de desarrollo Back End: JavaScript, Node.js, TypeScript, NestJS y Ruby (deseable). - Manejo de tecnologÃ­as de desarrollo Front End: React y Next.js (deseable Vue.js y Nuxt). - Experiencia en desarrollo Desarrollador/a de Software Full Stack",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "CAJA DE COMPENSACIÓN FAMILIAR DE ANTIOQUIA -COMFAMA",
+          "URL_DETALLE_VACANTE": "https://personas.serviciodeempleo.gov.co/detalle_oferta.aspx?sede_id=1626436242&proceso_id=68&dep_id=05"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "300049-123482",
+      "TITULO_VACANTE": "Desarrollador experto en aplicaciones TE",
+      "DESCRIPCION_VACANTE": "Importante empresa se encuentra en la bÃºsqueda de Desarrollador experto en aplicaciones  Estudios en desarrollo de software, IngenierÃ­a electrÃ³nica, de sistemas o afines.  Experiencia superior a 2 aÃ±os en:   Dominio avanzado en desarrollo web Backend y Frontend en arquitectura orientada a microservicios (ECS, S3, SSM)   Manejo de lenguajes de programaciÃ³n: Java, TypeScript, Python y Go.   Conocimientos sÃ³lidos en el diseÃ±o y despliegue de ETLs mediante procesos compilados.   Manejo de protocolos SFTP/SMTP/HTTP/SSH/Otros.   Experiencia trabajando con ecosistemas en la nube de AWS y manejo de automatizaciÃ³n mediante Infraestructura como CÃ³digo (IaC), GitHub Actions, Kubernetes y automatizaciÃ³n de procesos mediante Bash.  Funciones: Actuar como mano derecha de la jefatura tÃ©cnica y coordinar al equipo de desarrollo web. Apoyar en el liderazgo tÃ©cnico en el desarrollo de componentes web e integraciÃ³n. DiseÃ±ar y producir aplicaciones de software, mantener componentes conform",
+      "NIVEL_ESTUDIOS": "Universitarios",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "BOGOTÁ, D.C.",
+      "MUNICIPIO": "BOGOTÁ, D.C.",
+      "TIPO_CONTRATO": "Término indefinido",
+      "CANTIDAD_VACANTES": 1,
+      "CARGO": "Desarrollador de aplicaciones informÃ¡ticas",
+      "FECHA_VENCIMIENTO": "2026-08-10T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Otras actividades de servicios personales",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 0,
+      "MESES_EXPERIENCIA_CARGO": 432,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-07-23T00:00:00.000Z",
+      "BUSQUEDA": "300049-123482 CAJA COLOMBIANA DE SUBSIDIO FAMILIAR- COLSUBSIDIO Importante empresa se encuentra en la bÃºsqueda de Desarrollador experto en aplicaciones  Estudios en desarrollo de software, IngenierÃ­a electrÃ³nica, de sistemas o afines.  Experiencia superior a 2 aÃ±os en:   Dominio avanzado en desarrollo web Backend y Frontend en arquitectura orientada a microservicios (ECS, S3, SSM)   Manejo de lenguajes de programaciÃ³n: Java, TypeScript, Python y Go.   Conocimientos sÃ³lidos en el diseÃ±o y despliegue de ETLs mediante procesos compilados.   Manejo de protocolos SFTP/SMTP/HTTP/SSH/Otros.   Experiencia trabajando con ecosistemas en la nube de AWS y manejo de automatizaciÃ³n mediante Infraestructura como CÃ³digo (IaC), GitHub Actions, Kubernetes y automatizaciÃ³n de procesos mediante Bash.  Funciones: Actuar como mano derecha de la jefatura tÃ©cnica y coordinar al equipo de desarrollo web. Apoyar en el liderazgo tÃ©cnico en el desarrollo de componentes web e integraciÃ³n. DiseÃ±ar y producir aplicaciones de software, mantener componentes conform Desarrollador experto en aplicaciones TE",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "CAJA COLOMBIANA DE SUBSIDIO FAMILIAR- COLSUBSIDIO",
+          "URL_DETALLE_VACANTE": "https://personas.serviciodeempleo.gov.co/detalle_oferta.aspx?sede_id=300049&proceso_id=123482&dep_id=11"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "985755",
+      "TITULO_VACANTE": "Desarrollador/a Backend Python  con o sin discapacidad 1626040293-354",
+      "DESCRIPCION_VACANTE": "Importante empresa del sector de desarrollo de software y tecnologias de la informacion busca Desarrollador/a Backend (Python -Databricks) con cinco (5) anos o mas de experiencia, que desee aportar su talento en el desarrollo de soluciones backend,disenando y optimizando sistemas de datos a gran escala e inteligencia artificial mediante la implementacion de procesos ETL ytecnologias de alto rendimiento.Formacion academica: Profesional en Ingenieria de Sistemas o carreras afines.Requerimientos para el cargo:- Conocimientos en SQL Server y Oracle.- Desarrollo con Python y FastAPI.- Manejo de Databricks.- Conocimientos en Inteligencia Artificial.- Desarrollo e implementacion de procesos ETL (extraccion, transformacion y carga de datos).Mision del cargo: Desarrollar y optimizar soluciones backend, garantizando el rendimiento, la seguridad y la escalabilidad de lossistemas de datos y las aplicaciones.Funciones:- Implementar componentes, funciones, bases de datos y servicios desde el lado",
+      "NIVEL_ESTUDIOS": "Universitarios",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "ANTIOQUIA",
+      "MUNICIPIO": "MEDELLÍN",
+      "TIPO_CONTRATO": "Término indefinido",
+      "CANTIDAD_VACANTES": 1,
+      "CARGO": "Desarrollador/a Backend Python  con o sin discapacidad 1626040293-354",
+      "FECHA_VENCIMIENTO": "2026-09-07T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Administracion y oficina",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 1,
+      "MESES_EXPERIENCIA_CARGO": 60,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-07-08T00:00:00.000Z",
+      "BUSQUEDA": "985755 MAGNETO GLOBAL S.A.S. Importante empresa del sector de desarrollo de software y tecnologias de la informacion busca Desarrollador/a Backend (Python -Databricks) con cinco (5) anos o mas de experiencia, que desee aportar su talento en el desarrollo de soluciones backend,disenando y optimizando sistemas de datos a gran escala e inteligencia artificial mediante la implementacion de procesos ETL ytecnologias de alto rendimiento.Formacion academica: Profesional en Ingenieria de Sistemas o carreras afines.Requerimientos para el cargo:- Conocimientos en SQL Server y Oracle.- Desarrollo con Python y FastAPI.- Manejo de Databricks.- Conocimientos en Inteligencia Artificial.- Desarrollo e implementacion de procesos ETL (extraccion, transformacion y carga de datos).Mision del cargo: Desarrollar y optimizar soluciones backend, garantizando el rendimiento, la seguridad y la escalabilidad de lossistemas de datos y las aplicaciones.Funciones:- Implementar componentes, funciones, bases de datos y servicios desde el lado Desarrollador/a Backend Python  con o sin discapacidad 1626040293-354",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "MAGNETO GLOBAL S.A.S.",
+          "URL_DETALLE_VACANTE": "https://www.magneto365.com/co/empleos/desarrolladora-backend-python-con-o-sin-discapacidad-1626040293-354-985755?utm_source=public_service_jobs_apply&utm_medium=referral&utm_campaign=agencia-empleo-comfama"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "984253",
+      "TITULO_VACANTE": "Desarrollador/a Open SmartFlex con o sin discapacidad 1626040293-350",
+      "DESCRIPCION_VACANTE": "Importante empresa del sector de desarrollo de software y tecnologias de la informacion busca Desarrollador/a Open SmartFlex concinco (5) anos o mas de experiencia, que desee aportar su talento al desarrollo de soluciones sobre la plataforma OPEN SmartFlex,contribuyendo al crecimiento de la organizacion mediante la implementacion de desarrollos de alta calidad y escalabilidad.Formacion academica: Profesional en Ingenieria de Sistemas o carreras afines.Requerimientos para el cargo:- Conocimientos en OPEN SmartFlex.- Deseable conocimientos en OPEN 8.Mision del cargo: Desarrollar soluciones sobre el modulo de producto de OPEN SmartFlex, garantizando la calidad, estabilidad yevolucion de la plataforma, de acuerdo con los lineamientos establecidos por el fabricante y las necesidades del negocio.Funciones:- Generar soluciones de valor para el cliente con parametros de calidad que permitan la evolucion y escalabilidad de la plataformay sus personalizaciones.- Construir personalizaciones y b",
+      "NIVEL_ESTUDIOS": "Otro",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "ANTIOQUIA",
+      "MUNICIPIO": "MEDELLÍN",
+      "TIPO_CONTRATO": "Término indefinido",
+      "CANTIDAD_VACANTES": 4,
+      "CARGO": "Desarrollador/a Open SmartFlex con o sin discapacidad 1626040293-350",
+      "FECHA_VENCIMIENTO": "2026-09-09T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Administracion y oficina",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 1,
+      "MESES_EXPERIENCIA_CARGO": 60,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-07-06T00:00:00.000Z",
+      "BUSQUEDA": "984253 MAGNETO GLOBAL S.A.S. Importante empresa del sector de desarrollo de software y tecnologias de la informacion busca Desarrollador/a Open SmartFlex concinco (5) anos o mas de experiencia, que desee aportar su talento al desarrollo de soluciones sobre la plataforma OPEN SmartFlex,contribuyendo al crecimiento de la organizacion mediante la implementacion de desarrollos de alta calidad y escalabilidad.Formacion academica: Profesional en Ingenieria de Sistemas o carreras afines.Requerimientos para el cargo:- Conocimientos en OPEN SmartFlex.- Deseable conocimientos en OPEN 8.Mision del cargo: Desarrollar soluciones sobre el modulo de producto de OPEN SmartFlex, garantizando la calidad, estabilidad yevolucion de la plataforma, de acuerdo con los lineamientos establecidos por el fabricante y las necesidades del negocio.Funciones:- Generar soluciones de valor para el cliente con parametros de calidad que permitan la evolucion y escalabilidad de la plataformay sus personalizaciones.- Construir personalizaciones y b Desarrollador/a Open SmartFlex con o sin discapacidad 1626040293-350",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "MAGNETO GLOBAL S.A.S.",
+          "URL_DETALLE_VACANTE": "https://www.magneto365.com/co/empleos/desarrolladora-open-smartflex-con-o-sin-discapacidad-1626040293-350-984253?utm_source=public_service_jobs_apply&utm_medium=referral&utm_campaign=agencia-empleo-comfama"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "1626436242-58",
+      "TITULO_VACANTE": "Desarrollador/a de Software Full Stack",
+      "DESCRIPCION_VACANTE": "Importante empresa del sector servicios se encuentra en bÃºsqueda de un/a Desarrollador/a de Software Full Stack con una experiencia de tres (3) aÃ±os, con cargos relacionados.  FormaciÃ³n acadÃ©mica: Profesional, Especialista o MagÃ­ster en IngenierÃ­a de Sistemas o carreras afines. Se aceptan candidatos/as graduados/as o con estudios en curso.  Requerimientos y/o conocimientos para el cargo: - Profesional en IngenierÃ­a de Sistemas o carreras afines. - Experiencia en codificaciÃ³n, documentaciÃ³n e implementaciÃ³n de software Full Stack para aplicaciones web y mÃ³viles. - Conocimiento en metodologÃ­as Ã¡giles, pruebas unitarias y herramientas para el ciclo de vida del desarrollo de software con prÃ¡cticas DevOps. - Conocimientos en tecnologÃ­as de nube AWS. - Manejo de tecnologÃ­as de desarrollo Back End: JavaScript, Node.js, TypeScript, NestJS y Ruby (deseable). - Manejo de tecnologÃ­as de desarrollo Front End: React y Next.js (deseable Vue.js y Nuxt). - Experiencia en desarrollo",
+      "NIVEL_ESTUDIOS": "Universitarios",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "ANTIOQUIA",
+      "MUNICIPIO": "MEDELLÍN",
+      "TIPO_CONTRATO": "Término indefinido",
+      "CANTIDAD_VACANTES": 1,
+      "CARGO": "Desarrollador de software",
+      "FECHA_VENCIMIENTO": "2027-01-01T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Otras actividades de servicios personales",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 0,
+      "MESES_EXPERIENCIA_CARGO": 432,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-07-06T00:00:00.000Z",
+      "BUSQUEDA": "1626436242-58 CAJA DE COMPENSACIoN FAMILIAR DE ANTIOQUIA -COMFAMA Importante empresa del sector servicios se encuentra en bÃºsqueda de un/a Desarrollador/a de Software Full Stack con una experiencia de tres (3) aÃ±os, con cargos relacionados.  FormaciÃ³n acadÃ©mica: Profesional, Especialista o MagÃ­ster en IngenierÃ­a de Sistemas o carreras afines. Se aceptan candidatos/as graduados/as o con estudios en curso.  Requerimientos y/o conocimientos para el cargo: - Profesional en IngenierÃ­a de Sistemas o carreras afines. - Experiencia en codificaciÃ³n, documentaciÃ³n e implementaciÃ³n de software Full Stack para aplicaciones web y mÃ³viles. - Conocimiento en metodologÃ­as Ã¡giles, pruebas unitarias y herramientas para el ciclo de vida del desarrollo de software con prÃ¡cticas DevOps. - Conocimientos en tecnologÃ­as de nube AWS. - Manejo de tecnologÃ­as de desarrollo Back End: JavaScript, Node.js, TypeScript, NestJS y Ruby (deseable). - Manejo de tecnologÃ­as de desarrollo Front End: React y Next.js (deseable Vue.js y Nuxt). - Experiencia en desarrollo Desarrollador/a de Software Full Stack",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "CAJA DE COMPENSACIÓN FAMILIAR DE ANTIOQUIA -COMFAMA",
+          "URL_DETALLE_VACANTE": "https://personas.serviciodeempleo.gov.co/detalle_oferta.aspx?sede_id=1626436242&proceso_id=58&dep_id=05"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "1626532162-2",
+      "TITULO_VACANTE": "Desarrollador senior full-stack",
+      "DESCRIPCION_VACANTE": "La agencia de gestiÃ³n y colocaciÃ³n de empleo COMFANDI, en alianza con una importante empresa, requiere para su equipo de trabajo Desarrollador senior full-stack (Cali).  FUNCIONES: - Desarrollar y mantener funcionalidades de negocio con Ã©nfasis en lÃ³gica financiera de alta precisiÃ³n. - Implementar cÃ¡lculos financieros relacionados con cuotas, amortizaciÃ³n, IVA, mÃ¡rgenes, markup y reglas de redondeo. - DiseÃ±ar y desarrollar motores de reglas parametrizables que permitan adaptar las polÃ­ticas de negocio sin cambios complejos de cÃ³digo. - Construir y mantener servicios backend robustos, escalables y alineados con la arquitectura del proyecto. - Desarrollar pruebas automatizadas y aplicar prÃ¡cticas de TDD para garantizar la calidad y estabilidad de las soluciones. - Crear y mantener pruebas unitarias de su propio cÃ³digo, asegurando una cobertura mÃ­nima del 80%. - Validar la exactitud de los cÃ¡lculos y procesos mediante pruebas funcionales y tÃ©cnicas. - Participar en revis",
+      "NIVEL_ESTUDIOS": "Media",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "VALLE DEL CAUCA",
+      "MUNICIPIO": "CALI",
+      "TIPO_CONTRATO": "Prestación de servicios",
+      "CANTIDAD_VACANTES": 2,
+      "CARGO": "Ingeniero de desarrollo software",
+      "FECHA_VENCIMIENTO": "2026-09-25T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Desarrollo de sistemas informÃ¡ticos (planificaciÃ³n, anÃ¡lisis, diseÃ±o, programaciÃ³n, pruebas), consultorÃ­a informÃ¡tica y actividades relacionadas",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 0,
+      "MESES_EXPERIENCIA_CARGO": 0,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-06-25T00:00:00.000Z",
+      "BUSQUEDA": "1626532162-2 CAJA DE COMPENSACIoN FAMILIAR DEL VALLE DEL CAUCA - COMFANDI La agencia de gestiÃ³n y colocaciÃ³n de empleo COMFANDI, en alianza con una importante empresa, requiere para su equipo de trabajo Desarrollador senior full-stack (Cali).  FUNCIONES: - Desarrollar y mantener funcionalidades de negocio con Ã©nfasis en lÃ³gica financiera de alta precisiÃ³n. - Implementar cÃ¡lculos financieros relacionados con cuotas, amortizaciÃ³n, IVA, mÃ¡rgenes, markup y reglas de redondeo. - DiseÃ±ar y desarrollar motores de reglas parametrizables que permitan adaptar las polÃ­ticas de negocio sin cambios complejos de cÃ³digo. - Construir y mantener servicios backend robustos, escalables y alineados con la arquitectura del proyecto. - Desarrollar pruebas automatizadas y aplicar prÃ¡cticas de TDD para garantizar la calidad y estabilidad de las soluciones. - Crear y mantener pruebas unitarias de su propio cÃ³digo, asegurando una cobertura mÃ­nima del 80%. - Validar la exactitud de los cÃ¡lculos y procesos mediante pruebas funcionales y tÃ©cnicas. - Participar en revis Desarrollador senior full-stack",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "CAJA DE COMPENSACIÓN FAMILIAR DEL VALLE DEL CAUCA - COMFANDI",
+          "URL_DETALLE_VACANTE": "https://personas.serviciodeempleo.gov.co/detalle_oferta.aspx?sede_id=1626532162&proceso_id=2&dep_id=76"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "1626532162-3",
+      "TITULO_VACANTE": "Desarrollador mid full-stack",
+      "DESCRIPCION_VACANTE": "La agencia de gestiÃ³n y colocaciÃ³n de empleo COMFANDI, en alianza con una importante empresa, requiere para su equipo de trabajo Desarrollador mid full-stack (Cali).  FUNCIONES: - Desarrollar funcionalidades del producto a partir de historias de usuario y requerimientos previamente definidos. - Construir y mantener interfaces web utilizando React y TypeScript. - Integrar componentes frontend con APIs REST y gestionar el estado de las aplicaciones. - Desarrollar endpoints, validaciones y lÃ³gica de negocio en el backend utilizando el stack tecnolÃ³gico del proyecto. - Implementar consultas y operaciones sobre bases de datos relacionales (SQL). - Participar en el diseÃ±o tÃ©cnico y la implementaciÃ³n de nuevas funcionalidades bajo la guÃ­a del Tech Lead y desarrolladores senior. - Elaborar pruebas unitarias para garantizar la calidad y correcto funcionamiento de su cÃ³digo. - Gestionar cambios mediante Git y colaborar a travÃ©s de procesos de Pull Requests y revisiÃ³n de cÃ³digo. - C",
+      "NIVEL_ESTUDIOS": "Media",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "VALLE DEL CAUCA",
+      "MUNICIPIO": "CALI",
+      "TIPO_CONTRATO": "Prestación de servicios",
+      "CANTIDAD_VACANTES": 2,
+      "CARGO": "Ingeniero de desarrollo software",
+      "FECHA_VENCIMIENTO": "2026-09-25T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Desarrollo de sistemas informÃ¡ticos (planificaciÃ³n, anÃ¡lisis, diseÃ±o, programaciÃ³n, pruebas), consultorÃ­a informÃ¡tica y actividades relacionadas",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 0,
+      "MESES_EXPERIENCIA_CARGO": 0,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-06-25T00:00:00.000Z",
+      "BUSQUEDA": "1626532162-3 CAJA DE COMPENSACIoN FAMILIAR DEL VALLE DEL CAUCA - COMFANDI La agencia de gestiÃ³n y colocaciÃ³n de empleo COMFANDI, en alianza con una importante empresa, requiere para su equipo de trabajo Desarrollador mid full-stack (Cali).  FUNCIONES: - Desarrollar funcionalidades del producto a partir de historias de usuario y requerimientos previamente definidos. - Construir y mantener interfaces web utilizando React y TypeScript. - Integrar componentes frontend con APIs REST y gestionar el estado de las aplicaciones. - Desarrollar endpoints, validaciones y lÃ³gica de negocio en el backend utilizando el stack tecnolÃ³gico del proyecto. - Implementar consultas y operaciones sobre bases de datos relacionales (SQL). - Participar en el diseÃ±o tÃ©cnico y la implementaciÃ³n de nuevas funcionalidades bajo la guÃ­a del Tech Lead y desarrolladores senior. - Elaborar pruebas unitarias para garantizar la calidad y correcto funcionamiento de su cÃ³digo. - Gestionar cambios mediante Git y colaborar a travÃ©s de procesos de Pull Requests y revisiÃ³n de cÃ³digo. - C Desarrollador mid full-stack",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "CAJA DE COMPENSACIÓN FAMILIAR DEL VALLE DEL CAUCA - COMFANDI",
+          "URL_DETALLE_VACANTE": "https://personas.serviciodeempleo.gov.co/detalle_oferta.aspx?sede_id=1626532162&proceso_id=3&dep_id=76"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "942282",
+      "TITULO_VACANTE": "Desarrollador/a lider tecnico/a para personas con o sin discapacidad 345397-230",
+      "DESCRIPCION_VACANTE": "Importante institucion del sector educativo se encuentra en busqueda de un/a desarrollador/a lider tecnico/a para personas con osin discapacidad con cuatro (4) anos de experiencia laboral en desarrollo de software (.NET y JavaScript), arquitectura desoluciones, diseno de arquitecturas cloud, liderazgo tecnico de equipos de desarrollo, implementacion de microservicios y APIs, ygestion del ciclo completo de proyectos de software. Deseable experiencia en los sectores educativo, financiero o de servicios.Formacion academica: Profesional en Ingenieria de Sistemas, Ingenieria de Software, Ingenieria Informatica o carreras afines.Deseable especializacion o maestria en Arquitectura de Software, Desarrollo de Software, Cloud Computing o areas relacionadas.Requerimientos y/o conocimientos para el cargo:- Desarrollo de software con .NET, JavaScript, TypeScript, Node.js y frameworks modernos como React o Angular.- Diseno y arquitectura de soluciones de software seguras, escalables y resilientes.",
+      "NIVEL_ESTUDIOS": "Especilización",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "ANTIOQUIA",
+      "MUNICIPIO": "MEDELLÍN",
+      "TIPO_CONTRATO": "Término indefinido",
+      "CANTIDAD_VACANTES": 2,
+      "CARGO": "Desarrollador/a lider tecnico/a para personas con o sin discapacidad 345397-230",
+      "FECHA_VENCIMIENTO": "2026-09-30T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Software, informatica y telecomunicaciones",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 0,
+      "MESES_EXPERIENCIA_CARGO": 48,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-06-09T00:00:00.000Z",
+      "BUSQUEDA": "942282 MAGNETO GLOBAL S.A.S. Importante institucion del sector educativo se encuentra en busqueda de un/a desarrollador/a lider tecnico/a para personas con osin discapacidad con cuatro (4) anos de experiencia laboral en desarrollo de software (.NET y JavaScript), arquitectura desoluciones, diseno de arquitecturas cloud, liderazgo tecnico de equipos de desarrollo, implementacion de microservicios y APIs, ygestion del ciclo completo de proyectos de software. Deseable experiencia en los sectores educativo, financiero o de servicios.Formacion academica: Profesional en Ingenieria de Sistemas, Ingenieria de Software, Ingenieria Informatica o carreras afines.Deseable especializacion o maestria en Arquitectura de Software, Desarrollo de Software, Cloud Computing o areas relacionadas.Requerimientos y/o conocimientos para el cargo:- Desarrollo de software con .NET, JavaScript, TypeScript, Node.js y frameworks modernos como React o Angular.- Diseno y arquitectura de soluciones de software seguras, escalables y resilientes. Desarrollador/a lider tecnico/a para personas con o sin discapacidad 345397-230",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "MAGNETO GLOBAL S.A.S.",
+          "URL_DETALLE_VACANTE": "https://www.magneto365.com/co/empleos/desarrolladora-lider-tecnicoa-para-personas-con-o-sin-discapacidad-345397-230-942282?utm_source=public_service_jobs_apply&utm_medium=referral&utm_campaign=agencia-empleo-comfama"
+        }
+      ],
+      "rn": "1"
+    },
+    {
+      "CODIGO_VACANTE": "1626436242-51",
+      "TITULO_VACANTE": "Desarrollador/a de software QA",
+      "DESCRIPCION_VACANTE": "Importante empresa del sector tecnolÃ³gico requiere un/a desarrollador/a de software QA con tres (3) aÃ±os de experiencia laboral en desarrollo de pruebas automatizadas de software. Experiencia en tecnologÃ­as web y mÃ³viles, metodologÃ­as Ã¡giles, y desarrollo con Java y Selenium. Conocimientos en tecnologÃ­as en la nube, especialmente AWS.  FormaciÃ³n acadÃ©mica: Profesional o tecnÃ³logo/a en IngenierÃ­a de Sistemas o Ã¡reas afines. Deseable posgrado en Ã¡reas relacionadas.  Requerimientos y/o conocimientos para el cargo: â€¢ TecnologÃ­as web y mÃ³viles. â€¢ MetodologÃ­as Ã¡giles. â€¢ Java y Selenium. â€¢ Pruebas automatizadas de software. â€¢ TecnologÃ­as en la nube (AWS).  MisiÃ³n del cargo: Certificar la calidad de las aplicaciones de software desde el punto de vista funcional y no funcional, con el fin de minimizar la probabilidad y el impacto de defectos en el uso del producto por parte del usuario final.  Funciones: â€¢ Garantizar el correcto funcionamiento de las funcionalid",
+      "NIVEL_ESTUDIOS": "Universitarios",
+      "RANGO_SALARIAL": "$6.000.001 - $8.000.000",
+      "DEPARTAMENTO": "ANTIOQUIA",
+      "MUNICIPIO": "MEDELLÍN",
+      "TIPO_CONTRATO": "Término indefinido",
+      "CANTIDAD_VACANTES": 1,
+      "CARGO": "Desarrollador de software",
+      "FECHA_VENCIMIENTO": "2026-07-29T00:00:00.000Z",
+      "SECTOR_ECONOMICO": "Otras actividades de servicios personales",
+      "TELETRABAJO": 1,
+      "DISCAPACIDAD": 0,
+      "MESES_EXPERIENCIA_CARGO": 432,
+      "HIDROCARBUROS": 0,
+      "PLAZA_PRACTICA": 0,
+      "FECHA_PUBLICACION": "2026-04-24T00:00:00.000Z",
+      "BUSQUEDA": "1626436242-51 CAJA DE COMPENSACIoN FAMILIAR DE ANTIOQUIA -COMFAMA Importante empresa del sector tecnolÃ³gico requiere un/a desarrollador/a de software QA con tres (3) aÃ±os de experiencia laboral en desarrollo de pruebas automatizadas de software. Experiencia en tecnologÃ­as web y mÃ³viles, metodologÃ­as Ã¡giles, y desarrollo con Java y Selenium. Conocimientos en tecnologÃ­as en la nube, especialmente AWS.  FormaciÃ³n acadÃ©mica: Profesional o tecnÃ³logo/a en IngenierÃ­a de Sistemas o Ã¡reas afines. Deseable posgrado en Ã¡reas relacionadas.  Requerimientos y/o conocimientos para el cargo: â€¢ TecnologÃ­as web y mÃ³viles. â€¢ MetodologÃ­as Ã¡giles. â€¢ Java y Selenium. â€¢ Pruebas automatizadas de software. â€¢ TecnologÃ­as en la nube (AWS).  MisiÃ³n del cargo: Certificar la calidad de las aplicaciones de software desde el punto de vista funcional y no funcional, con el fin de minimizar la probabilidad y el impacto de defectos en el uso del producto por parte del usuario final.  Funciones: â€¢ Garantizar el correcto funcionamiento de las funcionalid Desarrollador/a de software QA",
+      "DETALLES_PRESTADOR": [
+        {
+          "NOMBRE_PRESTADOR": "CAJA DE COMPENSACIÓN FAMILIAR DE ANTIOQUIA -COMFAMA",
+          "URL_DETALLE_VACANTE": "https://personas.serviciodeempleo.gov.co/detalle_oferta.aspx?sede_id=1626436242&proceso_id=51&dep_id=05"
+        }
+      ],
+      "rn": "1"
+    }
+  ],
+  "totalPages": 1,
+  "currentPage": 1,
+  "total_registros": 9,
+  "total": 289941,
+  "total_departments": [
+    {
+      "department": "ANTIOQUIA",
+      "total": 6
+    },
+    {
+      "department": "BOGOTÁ, D.C.",
+      "total": 1
+    },
+    {
+      "department": "VALLE DEL CAUCA",
+      "total": 2
+    }
+  ],
+  "total_municipios": [
+    {
+      "municipio": "BOGOTÁ, D.C.",
+      "total": 1
+    },
+    {
+      "municipio": "CALI",
+      "total": 2
+    },
+    {
+      "municipio": "MEDELLÍN",
+      "total": 6
+    }
+  ]
+}
